@@ -13,6 +13,7 @@ All notable changes to this app are written here. The format follows
 - playwright 1.65.1 (was 1.65.0).
 - playwright 1.65.2 (was 1.65.1).
 - playwright 1.66.0 (was 1.65.2).
+- playwright 1.66.1 (was 1.66.0).
 
 ## [0.2.1] - 2026-11-10
 
